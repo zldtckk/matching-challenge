@@ -1,3 +1,4 @@
+import '../css/style.css'
 import { showToast } from './utils/share.js'
 import * as home from './pages/home.js'
 import * as answer from './pages/answer.js'

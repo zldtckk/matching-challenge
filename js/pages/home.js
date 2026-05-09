@@ -37,7 +37,7 @@ export function render(container) {
   `
 
   document.getElementById('btnStart').onclick = () => {
-    app.navigate('answer?role=creator')
+    app.navigate('answer', { role: 'creator' })
   }
 
   const rankBtn = document.getElementById('btnRank')

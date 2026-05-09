@@ -90,7 +90,7 @@ export function downloadShareCard(canvas) {
  */
 export function copyShareLink(sessionId, name, answers) {
   const encoded = btoa(JSON.stringify(answers))
-  const url = `${window.location.origin}${window.location.pathname}#/answer?sid=${sessionId}&n=${encodeURIComponent(name)}&a=${encoded}`
+  const url = `${window.location.origin}${window.location.pathname}#/answer?role=receiver&sid=${sessionId}&n=${encodeURIComponent(name)}&a=${encoded}`
   navigator.clipboard.writeText(url).then(() => {
     showToast('✅ 链接已复制，分享给TA吧！')
   }).catch(() => {
